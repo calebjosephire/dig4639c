@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/static/css/main.e6c13ad2.css",
+    "main.js": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/static/js/main.9f91c1fb.js",
+    "static/js/453.f9c98810.chunk.js": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/static/js/453.f9c98810.chunk.js",
+    "index.html": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/index.html",
+    "main.e6c13ad2.css.map": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/static/css/main.e6c13ad2.css.map",
+    "main.9f91c1fb.js.map": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/static/js/main.9f91c1fb.js.map",
+    "453.f9c98810.chunk.js.map": "/calebjosephire/dig4639c/tree/react-exercise-app-2/react-exercise-app/static/js/453.f9c98810.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9f91c1fb.js"
+  ]
+}
